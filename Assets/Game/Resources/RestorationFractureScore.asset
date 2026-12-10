@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0ad27043b995634d9b601c2b85615c0, type: 3}
+  m_Name: RestorationFractureScore
+  m_EditorClassIdentifier: BeneathTheVeil.Runtime::BeneathTheVeil.Presentation.RecordedFractureScore
+  cracking: {fileID: 8300000, guid: c4cdf92be8f501049b77612bbe86eb97, type: 3}
+  breaking: {fileID: 8300000, guid: 6ffee2c56c6c07944af92f0d614aa70a, type: 3}
+  breakingPlaybackOffset: 3.8
+  breakingImpactTime: 0.525
+  visualEventOffset: 0
+  intensityMultiplier: 1
+  crackingGain: 0.45
+  breakingGain: 0.32
+  schedulingLead: 0.1
+  events:
+  - time: 0.31
+    intensity: 1
+  - time: 0.4
+    intensity: 0.6043
+  - time: 0.57
+    intensity: 0.2922
+  - time: 0.685
+    intensity: 0.2705
+  - time: 0.78
+    intensity: 0.6638
+  - time: 0.885
+    intensity: 0.3745
+  - time: 0.98
+    intensity: 0.7764
+  - time: 1.145
+    intensity: 0.1785
+  - time: 1.25
+    intensity: 0.3772
+  - time: 1.48
+    intensity: 0.6171
+  - time: 1.73
+    intensity: 0.2478
+  - time: 2.155
+    intensity: 0.2031
+  - time: 2.285
+    intensity: 0.627
+  - time: 2.55
+    intensity: 0.4104
+  - time: 2.705
+    intensity: 0.2808
+  - time: 2.84
+    intensity: 0.1746
+  - time: 2.93
+    intensity: 0.4817
+  - time: 3.085
+    intensity: 0.5733
+  - time: 3.265
+    intensity: 0.4698
+  - time: 3.485
+    intensity: 0.3375
+  - time: 3.58
+    intensity: 0.3237
+  - time: 3.715
+    intensity: 0.6805
+  - time: 3.86
+    intensity: 0.5554
+  - time: 3.985
+    intensity: 0.2292
+  - time: 4.355
+    intensity: 0.3362
+  - time: 4.93
+    intensity: 0.2395
+  maximumSpinMultiplier: 0.4
+  originalLiftTopSpeed: 19.433517
+  levitationRise: 0.075
+  bobAmplitude: 0.014
+  bobFrequency: 1.15
+  initialWaveParticles: 6
+  initialWaveStreams: 2
+  humWhiteHold: 0.5
+  humFadeDuration: 1
+  endingWhiteHold: 2
+  endingWhiteFade: 1

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e1310a9d4046f841b6c6dae6c11bf21, type: 3}
+  m_Name: ElevatorGraph
+  m_EditorClassIdentifier: BeneathTheVeil.Runtime::BeneathTheVeil.Data.ElevatorGraph
+  source: Design/Beneath_the_Veil_MVP_Floors_v1.2.json
+  floors:
+  - floor: 1
+    destinations: 0b0000000700000010000000
+  - floor: 2
+    destinations: 120000000b0000000c000000
+  - floor: 3
+    destinations: 060000000c0000000f000000
+  - floor: 4
+    destinations: 11000000020000000b000000
+  - floor: 5
+    destinations: 0f0000001400000013000000
+  - floor: 6
+    destinations: 0c0000000d00000001000000
+  - floor: 7
+    destinations: 080000000900000012000000
+  - floor: 8
+    destinations: 0a0000000f00000003000000
+  - floor: 9
+    destinations: 020000000d00000014000000
+  - floor: 10
+    destinations: 100000000500000012000000
+  - floor: 11
+    destinations: 0e000000090000000a000000
+  - floor: 12
+    destinations: 05000000100000000e000000
+  - floor: 13
+    destinations: 130000000800000009000000
+  - floor: 14
+    destinations: 0d0000000a00000005000000
+  - floor: 15
+    destinations: 140000000700000002000000
+  - floor: 16
+    destinations: 07000000040000000f000000
+  - floor: 17
+    destinations: 0b0000000a00000015000000
+  - floor: 18
+    destinations: 0c0000000800000007000000
+  - floor: 19
+    destinations: 020000000e00000010000000
+  - floor: 20
+    destinations: 0e0000000500000013000000
+  - floor: 21
+    destinations: 12000000080000000d000000

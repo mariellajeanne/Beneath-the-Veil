@@ -1,0 +1,26 @@
+{
+    "name": "BeneathTheVeil.Tests.PlayMode",
+    "rootNamespace": "BeneathTheVeil.Tests",
+    "references": [
+        "BeneathTheVeil.Runtime",
+        "BeneathTheVeil.DebugTools",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Unity.Timeline",
+        "Unity.TextMeshPro"
+        ,"Unity.InputSystem", "Unity.InputSystem.TestFramework", "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a249875772fd95743a47128fe8c06de4, type: 3}
+  m_Name: Knowledge_ConfirmedNight
+  m_EditorClassIdentifier: BeneathTheVeil.Runtime::BeneathTheVeil.Data.KnowledgeVisualProfile
+  state: 2
+  stateLabel: "Confirmed \xB7 Night"
+  inscriptionColor: {r: 0.92, g: 0.83, b: 1, a: 1}
+  accentEmission: {r: 0.7152941, g: 0.45176473, b: 1.1796079, a: 3.2}
+  symbolMesh: {fileID: 4300000, guid: 9dae2cc8bc6f1a3459e114c4779d991e, type: 2}
+  textDistortion: 0.025
+  lightColor: {r: 0.41568628, g: 0.24705882, b: 0.6901961, a: 1}
+  lightIntensity: 2.2
+  particleColor: {r: 0.45, g: 0.2, b: 0.75, a: 0.75}
+  particleRate: 10
+  particleTurbulence: 1.2
+  revealFlashColor: {r: 1.2, g: 0.4, b: 2.6, a: 1}
+  revealFlashIntensity: 6
+  revealDuration: 1.6
+  revealSound: {fileID: 8300000, guid: a989ff192e7f6f743b8ca21c8c0372d8, type: 3}

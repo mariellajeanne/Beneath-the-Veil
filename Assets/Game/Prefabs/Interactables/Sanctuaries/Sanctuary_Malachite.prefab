@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5601200976346441490
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2379673250927815779, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_Name
+      value: Sanctuary_Malachite
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6416502430059697125, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7498212090973088511, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: gemstone
+      value: 
+      objectReference: {fileID: 11400000, guid: fa723205e3bae7947ae3543275c49a20, type: 2}
+    - target: {fileID: 9043215776954666122, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.b
+      value: 0.5679902
+      objectReference: {fileID: 0}
+    - target: {fileID: 9043215776954666122, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.g
+      value: 0.7549118
+      objectReference: {fileID: 0}
+    - target: {fileID: 9043215776954666122, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.r
+      value: 0.692549
+      objectReference: {fileID: 0}
+    - target: {fileID: 9043215776954666122, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: InitialModule.startColor.minColor.b
+      value: 0.6759926
+      objectReference: {fileID: 0}
+    - target: {fileID: 9043215776954666122, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: InitialModule.startColor.minColor.g
+      value: 0.8161838
+      objectReference: {fileID: 0}
+    - target: {fileID: 9043215776954666122, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: InitialModule.startColor.minColor.r
+      value: 0.76941174
+      objectReference: {fileID: 0}
+    - target: {fileID: 9043215776954666122, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: VelocityModule.orbitalX.minMaxState
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9043215776954666122, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: VelocityModule.orbitalZ.minMaxState
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9176446248986951536, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 59dd7c4949d3ed8478100b846f40e07c, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3fde7b1e86119bc40b335e16e63f02e0, type: 3}

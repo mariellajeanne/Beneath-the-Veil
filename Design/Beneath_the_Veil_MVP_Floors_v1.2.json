@@ -1,0 +1,607 @@
+{
+  "title": "Beneath the Veil",
+  "version": "MVP v1.2",
+  "config": {
+    "startingVitality": 100,
+    "maximumVitality": 100,
+    "travelCost": 20,
+    "restorativeHealing": 40,
+    "poisonDamage": 30,
+    "throwRange": 1,
+    "artifactsEnabled": false,
+    "retainKnowledgeOnReset": true
+  },
+  "floors": [
+    {
+      "floor": 1,
+      "destinations": [
+        11,
+        7,
+        16
+      ],
+      "identity": "Night",
+      "gemstone": "Amber",
+      "claims": [
+        {
+          "fact": [
+            "g",
+            2
+          ],
+          "polarity": true,
+          "text": "Floor 02 contains a gemstone."
+        },
+        {
+          "fact": [
+            "e",
+            16,
+            4
+          ],
+          "polarity": false,
+          "text": "Floor 16 does not lead to Floor 04."
+        }
+      ]
+    },
+    {
+      "floor": 2,
+      "destinations": [
+        18,
+        11,
+        12
+      ],
+      "identity": "Light",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "n",
+            18,
+            "Ruby"
+          ],
+          "polarity": true,
+          "text": "Ruby rests on Floor 18."
+        },
+        {
+          "fact": [
+            "e",
+            1,
+            16
+          ],
+          "polarity": true,
+          "text": "Floor 01 leads to Floor 16."
+        }
+      ]
+    },
+    {
+      "floor": 3,
+      "destinations": [
+        6,
+        12,
+        15
+      ],
+      "identity": "Light",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "i",
+            8
+          ],
+          "polarity": false,
+          "text": "Floor 08 tells lies."
+        },
+        {
+          "fact": [
+            "g",
+            4
+          ],
+          "polarity": true,
+          "text": "Floor 04 contains a gemstone."
+        }
+      ]
+    },
+    {
+      "floor": 4,
+      "destinations": [
+        17,
+        2,
+        11
+      ],
+      "identity": "Light",
+      "gemstone": "Diamond",
+      "claims": [
+        {
+          "fact": [
+            "i",
+            16
+          ],
+          "polarity": true,
+          "text": "Floor 16 tells the truth."
+        },
+        {
+          "fact": [
+            "g",
+            6
+          ],
+          "polarity": false,
+          "text": "Floor 06 contains no gemstone."
+        }
+      ]
+    },
+    {
+      "floor": 5,
+      "destinations": [
+        15,
+        20,
+        19
+      ],
+      "identity": "Night",
+      "gemstone": "Emerald",
+      "claims": [
+        {
+          "fact": [
+            "i",
+            20
+          ],
+          "polarity": true,
+          "text": "Floor 20 tells the truth."
+        },
+        {
+          "fact": [
+            "e",
+            15,
+            7
+          ],
+          "polarity": false,
+          "text": "Floor 15 does not lead to Floor 07."
+        }
+      ]
+    },
+    {
+      "floor": 6,
+      "destinations": [
+        12,
+        13,
+        1
+      ],
+      "identity": "Light",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "n",
+            13,
+            "Malachite"
+          ],
+          "polarity": true,
+          "text": "Malachite rests on Floor 13."
+        },
+        {
+          "fact": [
+            "e",
+            11,
+            10
+          ],
+          "polarity": true,
+          "text": "Floor 11 leads to Floor 10."
+        }
+      ]
+    },
+    {
+      "floor": 7,
+      "destinations": [
+        8,
+        9,
+        18
+      ],
+      "identity": "Night",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "g",
+            13
+          ],
+          "polarity": false,
+          "text": "Floor 13 contains no gemstone."
+        },
+        {
+          "fact": [
+            "n",
+            18,
+            "Ruby"
+          ],
+          "polarity": false,
+          "text": "Ruby does not rest on Floor 18."
+        }
+      ]
+    },
+    {
+      "floor": 8,
+      "destinations": [
+        10,
+        15,
+        3
+      ],
+      "identity": "Night",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "g",
+            9
+          ],
+          "polarity": true,
+          "text": "Floor 09 contains a gemstone."
+        },
+        {
+          "fact": [
+            "i",
+            3
+          ],
+          "polarity": false,
+          "text": "Floor 03 tells lies."
+        }
+      ]
+    },
+    {
+      "floor": 9,
+      "destinations": [
+        2,
+        13,
+        20
+      ],
+      "identity": "Night",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "g",
+            18
+          ],
+          "polarity": false,
+          "text": "Floor 18 contains no gemstone."
+        },
+        {
+          "fact": [
+            "i",
+            11
+          ],
+          "polarity": false,
+          "text": "Floor 11 tells lies."
+        }
+      ]
+    },
+    {
+      "floor": 10,
+      "destinations": [
+        16,
+        5,
+        18
+      ],
+      "identity": "Light",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "n",
+            5,
+            "Emerald"
+          ],
+          "polarity": true,
+          "text": "Emerald rests on Floor 05."
+        },
+        {
+          "fact": [
+            "e",
+            19,
+            16
+          ],
+          "polarity": true,
+          "text": "Floor 19 leads to Floor 16."
+        }
+      ]
+    },
+    {
+      "floor": 11,
+      "destinations": [
+        14,
+        9,
+        10
+      ],
+      "identity": "Light",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "i",
+            1
+          ],
+          "polarity": false,
+          "text": "Floor 01 tells lies."
+        },
+        {
+          "fact": [
+            "n",
+            19,
+            "Sapphire"
+          ],
+          "polarity": true,
+          "text": "Sapphire rests on Floor 19."
+        }
+      ]
+    },
+    {
+      "floor": 12,
+      "destinations": [
+        5,
+        16,
+        14
+      ],
+      "identity": "Light",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "g",
+            8
+          ],
+          "polarity": false,
+          "text": "Floor 08 contains no gemstone."
+        },
+        {
+          "fact": [
+            "i",
+            16
+          ],
+          "polarity": true,
+          "text": "Floor 16 tells the truth."
+        }
+      ]
+    },
+    {
+      "floor": 13,
+      "destinations": [
+        19,
+        8,
+        9
+      ],
+      "identity": "Night",
+      "gemstone": "Malachite",
+      "claims": [
+        {
+          "fact": [
+            "e",
+            9,
+            13
+          ],
+          "polarity": false,
+          "text": "Floor 09 does not lead to Floor 13."
+        },
+        {
+          "fact": [
+            "g",
+            7
+          ],
+          "polarity": true,
+          "text": "Floor 07 contains a gemstone."
+        }
+      ]
+    },
+    {
+      "floor": 14,
+      "destinations": [
+        13,
+        10,
+        5
+      ],
+      "identity": "Night",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "i",
+            18
+          ],
+          "polarity": true,
+          "text": "Floor 18 tells the truth."
+        },
+        {
+          "fact": [
+            "g",
+            16
+          ],
+          "polarity": true,
+          "text": "Floor 16 contains a gemstone."
+        }
+      ]
+    },
+    {
+      "floor": 15,
+      "destinations": [
+        20,
+        7,
+        2
+      ],
+      "identity": "Light",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "e",
+            20,
+            19
+          ],
+          "polarity": true,
+          "text": "Floor 20 leads to Floor 19."
+        },
+        {
+          "fact": [
+            "g",
+            17
+          ],
+          "polarity": false,
+          "text": "Floor 17 contains no gemstone."
+        }
+      ]
+    },
+    {
+      "floor": 16,
+      "destinations": [
+        7,
+        4,
+        15
+      ],
+      "identity": "Light",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "n",
+            4,
+            "Diamond"
+          ],
+          "polarity": true,
+          "text": "Diamond rests on Floor 04."
+        },
+        {
+          "fact": [
+            "i",
+            4
+          ],
+          "polarity": true,
+          "text": "Floor 04 tells the truth."
+        }
+      ]
+    },
+    {
+      "floor": 17,
+      "destinations": [
+        11,
+        10,
+        21
+      ],
+      "identity": "Light",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "e",
+            6,
+            13
+          ],
+          "polarity": true,
+          "text": "Floor 06 leads to Floor 13."
+        },
+        {
+          "fact": [
+            "n",
+            10,
+            "Amber"
+          ],
+          "polarity": false,
+          "text": "Amber does not rest on Floor 10."
+        }
+      ]
+    },
+    {
+      "floor": 18,
+      "destinations": [
+        12,
+        8,
+        7
+      ],
+      "identity": "Night",
+      "gemstone": "Ruby",
+      "claims": [
+        {
+          "fact": [
+            "n",
+            14,
+            "Diamond"
+          ],
+          "polarity": true,
+          "text": "Diamond rests on Floor 14."
+        },
+        {
+          "fact": [
+            "i",
+            14
+          ],
+          "polarity": true,
+          "text": "Floor 14 tells the truth."
+        }
+      ]
+    },
+    {
+      "floor": 19,
+      "destinations": [
+        2,
+        14,
+        16
+      ],
+      "identity": "Night",
+      "gemstone": "Sapphire",
+      "claims": [
+        {
+          "fact": [
+            "e",
+            12,
+            14
+          ],
+          "polarity": false,
+          "text": "Floor 12 does not lead to Floor 14."
+        },
+        {
+          "fact": [
+            "n",
+            13,
+            "Malachite"
+          ],
+          "polarity": false,
+          "text": "Malachite does not rest on Floor 13."
+        }
+      ]
+    },
+    {
+      "floor": 20,
+      "destinations": [
+        14,
+        5,
+        19
+      ],
+      "identity": "Night",
+      "gemstone": null,
+      "claims": [
+        {
+          "fact": [
+            "e",
+            14,
+            13
+          ],
+          "polarity": false,
+          "text": "Floor 14 does not lead to Floor 13."
+        },
+        {
+          "fact": [
+            "n",
+            19,
+            "Sapphire"
+          ],
+          "polarity": false,
+          "text": "Sapphire does not rest on Floor 19."
+        }
+      ]
+    },
+    {
+      "floor": 21,
+      "destinations": [
+        18,
+        8,
+        13
+      ],
+      "identity": "Final",
+      "gemstone": null,
+      "claims": []
+    }
+  ]
+}

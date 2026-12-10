@@ -1,0 +1,51 @@
+# Unity generated folders (never commit)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Crash reports and test output
+sysinfo.txt
+crashlytics-buildid.txt
+TestResults*.xml
+
+# Python caches from the Tools/ generators
+__pycache__/
+*.pyc
+
+
+# Diagnostic exports and development backups
+/Design/Screenshots/
+/TestResults/
+/ProfilerCaptures/
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+*_BackUpThisFolder_ButDontShipItWithYourGame/

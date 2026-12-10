@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4250205578724393242
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3678437019452228767, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: be266f78c314e244f92e48d783ecc815, type: 2}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4329592375427237576, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5005420042298402799, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_Color.b
+      value: 0.34509805
+      objectReference: {fileID: 0}
+    - target: {fileID: 5005420042298402799, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_Color.g
+      value: 0.18039218
+      objectReference: {fileID: 0}
+    - target: {fileID: 5935766549459554673, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: InitialModule.startColor.minColor.b
+      value: 0.29803923
+      objectReference: {fileID: 0}
+    - target: {fileID: 5935766549459554673, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: InitialModule.startColor.minColor.g
+      value: 0.14901961
+      objectReference: {fileID: 0}
+    - target: {fileID: 5935766549459554673, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: InitialModule.startColor.minColor.r
+      value: 0.78431374
+      objectReference: {fileID: 0}
+    - target: {fileID: 8535772393234922904, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: definition
+      value: 
+      objectReference: {fileID: 11400000, guid: 3a4f861c3b8bd524b98b49a4e97cf599, type: 2}
+    - target: {fileID: 8743098329584208366, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
+      propertyPath: m_Name
+      value: Gemstone_Ruby
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 22a9f28c76999e948b8a07e79d0f2fe6, type: 3}
